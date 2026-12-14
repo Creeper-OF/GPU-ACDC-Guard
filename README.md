@@ -40,3 +40,9 @@
 按 **6** 请求驱动恢复默认频率并停用策略。若已启用计划任务，按 **5** 关闭它，确认任务已移除后再删除目录。若有异常，检查同目录的 `guard.log` 和驱动返回信息。脚本的恢复提示未逐项检查驱动退出码，请核实实际状态。
 
 反馈时请附上笔记本型号、GPU、驱动版本、供电模式及错误信息，隐去个人路径和设备标识。
+
+## 许可证
+
+Copyright © 2026 Creeper-OF
+
+本项目采用 [Apache License 2.0](LICENSE)。[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
