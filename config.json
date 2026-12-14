@@ -1,0 +1,15 @@
+{
+    "enabled": true,
+    "ac": {
+        "core_min_mhz": 405,
+        "core_max_mhz": 0,
+        "mem_min_mhz": 0,
+        "mem_max_mhz": 0
+    },
+    "dc": {
+        "core_min_mhz": 405,
+        "core_max_mhz": 997,
+        "mem_min_mhz": 0,
+        "mem_max_mhz": 0
+    }
+}
