@@ -15,7 +15,7 @@
 
 面向 Windows 10/11、Windows PowerShell 5.1、单 NVIDIA 独显笔记本，重点面向 RTX 20 系及后续型号。需要 NVIDIA 驱动和 `nvidia-smi.exe`。是否支持锁频取决于机型、固件和驱动。多张 NVIDIA 显卡的机器请勿直接应用，当前脚本没有指定 GPU 编号。
 
-**已验证范围**　RTX 3060 Laptop GPU，驱动 621.01，通过只读档位扫描和状态查询，能识别 997 MHz 档位。未验证实际锁频、自动切换或其他型号的效果。
+**作者实测**　已在 RTX 3060 Laptop GPU 上连续测试数天，电池供电时锁频稳定生效，插拔电源时可自动切换配置。欢迎在 [Issues](https://github.com/Creeper-OF/GPU-ACDC-Guard/issues) 反馈其他机型和固件版本的测试结果。
 
 ## 第一次使用
 
@@ -25,6 +25,8 @@
 4. 手动测试正常后，可选按 **5** 注册计划任务，在开机、供电变化及唤醒时应用策略，无需保持工具窗口打开。
 
 > 计划任务 `GpuAcDcGuard_System` 以 SYSTEM 身份运行。启用前请将工具放在仅管理员可修改的目录，例如 `C:\Program Files\GPU-ACDC-Guard`，避免其他用户修改脚本。移动目录前先关闭任务。
+>
+> 放在 `Program Files` 下时，建议通过启动菜单的 **2** 或 **3** 修改配置。若要手动编辑 `config.json`，请以管理员身份打开编辑器后再保存。
 
 ### 仅读取信息
 
